@@ -1,0 +1,1 @@
+# Proyecto-CRUD-flutter-console-firebase-6J-Abril-2026-2
